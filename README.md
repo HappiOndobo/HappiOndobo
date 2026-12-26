@@ -29,7 +29,7 @@ Currently building toward roles that combine both — software engineering with 
 | Degree | Institution | Year | Note |
 |--------|-------------|------|------|
 | M.Sc. Information Security | MTUCI, Moscow 🇷🇺 | 2026 | 🏅 **Red Diploma** (Distinction) |
-| B.Sc. Software Engineering | IAI, Cameroon 🇨🇲 | 2023 | — |
+| B.Sc. Software Engineering | IAI, Cameroon 🇨🇲 | 2023 | 🏅 **With Honors** |
 
 **Master's Thesis:** *"Research and Development of a Risk-Based Security Framework for IoT Devices using Machine Learning"*
 
@@ -68,8 +68,8 @@ Interactive dashboard for unsupervised anomaly detection on any network traffic 
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| **MEDCERT** | Platform for issuing official artist certificates — Cameroon case study | Code complete, pushing to GitHub soon |
-| **AgroBIZZ** | E-commerce platform for ordering and delivery of agricultural products | Code complete, pushing to GitHub soon |
+| **MEDCERT** | Platform for issuing official artist certificates — Cameroon case study |
+| **AgroBIZZ** | E-commerce platform for ordering and delivery of agricultural products | Under Control by MINAC-Cameroun
 | **Zepythagore** | Education platform connecting students with professors — co-founding member (IAI-DEV Club, 2021) | [zepythagore.com](https://zepythagore.com) |
 
 ---
